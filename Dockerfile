@@ -21,5 +21,5 @@ ENV PYTHONPATH=/app
 
 # Railway provides the PORT environment variable. We do NOT set it here.
 
-# Use shell form for CMD to allow variable expansion for the port
-CMD uvicorn backend.app.main:app --host 0.0.0.0 --port ${PORT}
+# Start the application using the python module approach to ensure PORT is handled correctly
+CMD ["python", "-m", "backend.app.main"]

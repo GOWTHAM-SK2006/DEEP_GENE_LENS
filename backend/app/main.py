@@ -65,3 +65,9 @@ def create_app() -> FastAPI:
 
 app = create_app()
 
+if __name__ == "__main__":
+    import uvicorn
+    # Railway provides the PORT environment variable, defaulting to 8000 for local dev
+    port = int(os.environ.get("PORT", 8000))
+    uvicorn.run("backend.app.main:app", host="0.0.0.0", port=port)
+
