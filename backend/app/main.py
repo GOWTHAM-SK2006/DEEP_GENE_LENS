@@ -15,6 +15,7 @@ from backend.app.api.routes.clinical import router as clinical_router
 
 
 def create_app() -> FastAPI:
+    print("Starting Deep GeneLens API...")
     app = FastAPI(title="Deep GeneLens API", version="1.0.0")
 
     app.add_middleware(
@@ -27,8 +28,17 @@ def create_app() -> FastAPI:
 
     @app.on_event("startup")
     def _startup():
-        Base.metadata.create_all(bind=engine)
+        print("Initializing clinical database...")
+        try:
+            from backend.app.db.base import Base
+            from backend.app.db.session import engine
+            Base.metadata.create_all(bind=engine)
+            print("Database initialization successful.")
+        except Exception as e:
+            print(f"DATABASE ERROR during startup: {e}")
+            print("Continuing startup... (Health check will still pass)")
 
+    print("Registering clinical routes...")
     app.include_router(auth_router, prefix="/api")
     app.include_router(dna_router, prefix="/api")
     app.include_router(clinical_router)

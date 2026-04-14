@@ -19,8 +19,7 @@ COPY frontend /app/frontend
 # Set Python path
 ENV PYTHONPATH=/app
 
-# Railway provides the PORT environment variable
-ENV PORT=8000
+# Railway provides the PORT environment variable. We do NOT set it here.
 
 # Use shell form for CMD to allow variable expansion for the port
 CMD uvicorn backend.app.main:app --host 0.0.0.0 --port ${PORT}
