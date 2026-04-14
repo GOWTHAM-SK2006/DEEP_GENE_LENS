@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login | Deep GeneLens</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="./style.css">
+</head>
+<body class="flex items-center justify-center min-h-screen relative overflow-hidden">
+    <div class="absolute -top-24 -right-24 w-96 h-96 bg-indigo-600/20 blur-[120px] rounded-full"></div>
+    <div class="absolute -bottom-24 -left-24 w-72 h-72 bg-purple-600/10 blur-[100px] rounded-full"></div>
+
+    <div class="w-full max-w-md px-6 animate-fade-in">
+        <div class="text-center mb-10">
+            <a href="./index.html" class="inline-flex items-center gap-2 mb-6">
+                <div class="h-8 w-8 rounded-lg bg-indigo-500 flex items-center justify-center font-bold text-white shadow-lg shadow-indigo-500/20">G</div>
+                <span class="text-xl font-bold tracking-tight">Deep<span class="text-indigo-400">GeneLens</span></span>
+            </a>
+            <h1 class="text-3xl font-bold">Welcome Back</h1>
+            <p class="text-slate-400 mt-2">Enter your credentials to access your genomic data</p>
+        </div>
+
+        <div class="glass-card rounded-3xl p-8">
+            <div id="msg" class="mb-6 hidden p-4 rounded-xl text-sm border bg-slate-950/50"></div>
+            
+            <form id="loginForm" class="space-y-6">
+                <div>
+                    <label for="email" class="block text-sm font-medium text-slate-300 mb-2">Email Address</label>
+                    <input type="email" id="email" required class="w-full rounded-xl bg-slate-950 border border-slate-800 px-4 py-3 text-white placeholder-slate-600 focus:outline-none focus:ring-2 focus:ring-indigo-500/50 focus:border-indigo-500/50 transition-all" placeholder="name@company.com">
+                </div>
+                <div>
+                    <label for="password" class="block text-sm font-medium text-slate-300 mb-2">Password</label>
+                    <input type="password" id="password" required class="w-full rounded-xl bg-slate-950 border border-slate-800 px-4 py-3 text-white placeholder-slate-600 focus:outline-none focus:ring-2 focus:ring-indigo-500/50 focus:border-indigo-500/50 transition-all" placeholder="••••••••">
+                </div>
+                <button type="submit" class="btn-primary w-full rounded-xl py-3.5 font-bold text-white shadow-lg shadow-indigo-500/20">
+                    Sign In
+                </button>
+            </form>
+
+            <div class="mt-8 text-center text-sm text-slate-400">
+                Don't have an account? 
+                <a href="./signup.html" class="text-indigo-400 font-semibold hover:text-indigo-300">Create one for free</a>
+            </div>
+        </div>
+    </div>
+
+    <script src="./app.js"></script>
+</body>
+</html>

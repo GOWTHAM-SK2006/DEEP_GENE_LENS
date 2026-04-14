@@ -1,0 +1,35 @@
+{
+  "rules": [
+    {
+      "pattern": "CGT",
+      "disease": "Increased metabolic risk for Type 2 Diabetes",
+      "confidence": 0.45,
+      "description": "Common regulatory variant associated with glucose metabolism sensitivity."
+    },
+    {
+      "pattern": "GGA",
+      "disease": "Genetic predisposition for certain oncogenic mutations",
+      "confidence": 0.55,
+      "description": "Variant often found in regions associated with cell cycle regulation genes."
+    },
+    {
+      "pattern": "AGGCTA",
+      "disease": "Elevated risk for Hereditary Breast Cancer (BRCA signals)",
+      "confidence": 0.85,
+      "description": "High-confidence motif linked to BRCA1/2 genomic regions."
+    },
+    {
+      "pattern": "GTGCAC",
+      "disease": "Markers associated with Sickle Cell Hemoglobinopathies",
+      "confidence": 0.92,
+      "description": "Specific codon variant indicating potential hemoglobin beta chain anomalies."
+    },
+    {
+      "pattern": "TTTTTT",
+      "disease": "Variant signals related to Cystic Fibrosis (CFTR motifs)",
+      "confidence": 0.70,
+      "description": "Repetitive sequence pattern found in CFTR-related genomic islands."
+    }
+  ],
+  "default_disclaimer": "This is a toy heuristic model for demonstration only. Results are generated based on illustrative patterns and represent simplified genomic signals."
+}
